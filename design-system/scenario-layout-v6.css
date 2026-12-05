@@ -1,0 +1,69 @@
+/* Scenario layout contract v6: common geometry, separate intra/inter-section rhythm. */
+.ac-work{--gap-label:8px;--gap-control:16px;--gap-content:12px;--gap-section:24px;--pad-card:24px;--pad-page:32px;--row-gap:12px;--control-height:48px}
+.ac-work .frame{padding:32px var(--pad-page) 48px;gap:var(--gap-section)}
+.ac-work .frame.flow{gap:20px}
+.ac-work .heading{gap:8px}
+.ac-work .roleSurface{gap:var(--gap-section)}
+.ac-work .stack{gap:var(--gap-content);align-content:start}
+.ac-work .roleSurface>.stack{gap:var(--gap-section)}
+.ac-work .ac-card{padding:var(--pad-card);gap:var(--gap-content);align-content:start}
+.ac-work .ac-card>h2+.taskRow,.ac-work .ac-card>h2+.summaryRow{margin-top:0}
+.ac-work .ac-card>.summaryRow+.summaryRow{margin-top:calc(-1 * var(--gap-content))}
+.ac-work .ac-card>.taskRow+.taskRow{margin-top:calc(-1 * var(--gap-content))}
+.ac-work .form,.ac-work .ac-pair{gap:var(--gap-control);align-items:start}
+.ac-work label:not(.check):not(.choice){gap:var(--gap-label);align-content:start;font-size:14px;line-height:20px}
+.ac-work input:not([type=checkbox]):not([type=radio]):not([type=radio]),.ac-work select,.ac-work textarea{min-height:var(--control-height);font-size:16px;line-height:1.4;padding:12px;border-radius:var(--r-control)}
+.ac-work input[type=radio],.ac-work input[type=checkbox]{appearance:auto;width:20px;height:20px;min-height:0;padding:0;flex:none;margin:0;accent-color:var(--accent)}
+.ac-work input:disabled,.ac-work select:disabled,.ac-work textarea:disabled{background:var(--raised);border-color:transparent;color:var(--muted);opacity:1;cursor:not-allowed}
+.ac-work input[aria-invalid=true],.ac-work textarea[aria-invalid=true],.ac-work select[aria-invalid=true]{border-color:var(--accent)!important}
+.ac-work .check{min-height:44px;align-items:flex-start;gap:12px;padding:8px 0;line-height:1.45}
+.ac-work .check input{margin-top:1px}
+.ac-work .choiceGroup{padding:4px 12px}
+.ac-work .choice{padding:16px 12px;gap:12px;min-height:64px;align-items:start;border-radius:12px}
+.ac-work .choice input{margin-top:2px}
+.ac-work .choice:has(input:checked){box-shadow:none;background:var(--signal)}
+.ac-work .choice:has(input:focus-visible){outline:2px solid var(--focus);outline-offset:2px}
+.ac-work .choice .meta{margin-top:4px;font-size:14px;line-height:1.4}
+.ac-work .summaryRow{grid-template-columns:minmax(104px,.7fr) minmax(0,1.3fr);gap:var(--row-gap);padding:12px 0;align-items:start;line-height:1.45}
+.ac-work .summaryRow>.meta{font-size:13px;line-height:1.45}
+.ac-work .summaryRow>span:last-child{overflow-wrap:anywhere}
+.ac-work .taskRow{min-height:64px;padding:12px 0;gap:12px}
+.ac-work .taskRow small{margin-top:4px}
+.ac-work .taskRow:hover,.ac-work .queueOpen:hover{background:color-mix(in srgb,var(--raised) 70%,transparent)}
+.ac-work .reviewDetails{padding-top:8px}
+.ac-work .reviewDetails summary{min-height:44px;align-items:center}
+.ac-work .reviewDetails[open]>:not(summary){margin-top:12px}
+.ac-work .footer{gap:12px;padding-top:12px;align-items:center}
+.ac-work .footer>.meta{flex:1 1 200px;line-height:1.45}
+.ac-work .footer .ac-action{min-height:48px}
+.ac-work .error{background:var(--signal);border-radius:var(--r-control);padding:12px 16px;line-height:1.45}
+.ac-work .progress{height:4px;border-radius:4px}
+.ac-work .steps{gap:8px;line-height:20px}
+.ac-work .setupFlow{display:grid;gap:16px;align-content:start}
+.ac-work .metricBand>div,.ac-work .metricBand>button{padding:16px;gap:8px;align-content:start}
+.ac-work .metricBand strong{font-variant-numeric:tabular-nums}
+.ac-work .frame.flow>h1,.ac-work .frame.flow .heading h1,.ac-work .roleSurface h1{scroll-margin-top:80px}
+@container(max-width:680px){
+.ac-work .frame,.ac-work .roleSurface{--gap-section:20px;--pad-card:16px;--pad-page:16px;--gap-control:16px;--gap-content:12px;--row-gap:12px}
+.ac-work .frame{padding:20px var(--pad-page) 32px;gap:20px}
+.ac-work .frame.flow{gap:16px}
+.ac-work .roleSurface{gap:20px}
+.ac-work .ac-card{gap:12px}
+.ac-work .choiceGroup{padding:4px 8px}
+.ac-work .choice{padding:12px 8px;min-height:64px;gap:10px}
+.ac-work .summaryRow{grid-template-columns:minmax(88px,.8fr) minmax(0,1.2fr);gap:12px;padding:12px 0}
+.ac-work .summaryRow>.meta{font-size:13px}
+.ac-work .footer{gap:8px;padding-top:8px;align-items:stretch}
+.ac-work .footer>.meta{order:0}
+.ac-work .footer>.quiet{order:2}
+.ac-work .frame.flow>.footer{position:sticky;bottom:0;z-index:4;background:var(--canvas);padding:12px 0 max(12px,env(safe-area-inset-bottom));box-shadow:0 -1px 0 var(--line)}
+.ac-work .metricBand>div,.ac-work .metricBand>button{padding:12px 10px;gap:6px}
+}
+@container(max-width:360px){.ac-work .frame,.ac-work .roleSurface{--pad-page:12px;--pad-card:12px}.ac-work .summaryRow{grid-template-columns:1fr;gap:4px}.ac-work .metricBand>div,.ac-work .metricBand>button{padding:10px 6px}.ac-work .metricBand .meta{font-size:11px}}
+@media(max-height:700px){.ac-work .frame.flow>.footer{position:static;box-shadow:none;padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){.ac-work *{transition:none!important;scroll-behavior:auto!important}}
+/* Neutral material family: no routine perimeter outlines. */
+.ac-work .ac-card{box-shadow:none}.ac-work .ac-card.signal::before{display:none}.ac-work .ac-card.signal{background:radial-gradient(ellipse at 0% 0%,rgba(227,95,77,.08),transparent 72%),var(--surface);box-shadow:inset 0 1px 0 rgba(227,95,77,.26),0 6px 24px -16px rgba(227,95,77,.30)}.ac-work.dark .ac-card.signal{background:radial-gradient(ellipse at 0% 0%,rgba(227,95,77,.10),transparent 70%),var(--surface);box-shadow:inset 0 1px 0 rgba(227,95,77,.36),0 8px 32px -18px rgba(227,95,77,.42)}
+.ac-work input:not([type=checkbox]):not([type=radio]),.ac-work textarea,.ac-work select{background:var(--raised);border:0;box-shadow:inset 0 -1px 0 var(--control);padding:8px 12px}.ac-work input:focus,.ac-work textarea:focus,.ac-work select:focus{box-shadow:none}.ac-work label{gap:8px}.ac-work .ac-action{padding:12px 16px}.ac-work .ac-card:not(.signal){border:0}
+
+.ac-work input[aria-invalid=true],.ac-work textarea[aria-invalid=true],.ac-work select[aria-invalid=true]{box-shadow:inset 0 -2px 0 var(--accent)!important}.ac-work .footer>.quiet{margin-right:0}.ac-work .footer>.quiet:first-child{margin-right:auto}@container(max-width:680px){.ac-work .footer>.quiet:first-child{margin-right:0}}
