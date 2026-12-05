@@ -48,3 +48,31 @@ One focused task surface, no documentation header inside operational workspace. 
 
 ### Evidence / open gates
 Framer project https://framer.com/projects/YxgVoU9DjbRt3FbNFlGO, existing OperationsConsole.tsx revised. Queue, evidence and decision initial-state renders inspected in desktop and phone layouts. Code diagnostics empty. Preview controls were used to capture separate states: these are NOT evidence of a successful click-through. Local synthetic review/assignment, intake and audit examples are not server authentication, durable storage, cryptographic proof or live integration. Confirm/outcome click paths, all exception/permission/lease scenarios, all role workflows, 320px/landscape/tablet/4K, keyboard, screen reader, actual contrast and human optical approval remain unverified. No release recommendation.
+
+
+## Eight-role scenario coverage — Framer review iteration (2026-12-05)
+
+Source authority: src/service/auth/rbac.js, src/service/app.js, src/sales-envelope.js, src/pipeline.js, src/workflows/dsr-workflow.js, src/policy/change-manager.js, src/delivery/outbox.js, src/compliance/ledger.js, docs/DSR_POLICY_REVIEW_UX.md and the separate intake-integrity-site/mvp/engine.mjs. The site engine's conservative email-based classifier and the lab's canonical sales envelope / phone-role matcher are separate reference implementations, not interchangeable production contracts.
+
+| Role | Framer local workflow | Remaining production boundary |
+| --- | --- | --- |
+| sales | Contact, email or phone, one optional party, consent records, local intake → reviewer handoff | Full parties array, sales envelope optional commercial fields, authoritative resolver routes, canonical delivery, consent provenance and idempotency |
+| reviewer | Masked queue → claim → evidence → decision → confirmation → local outcome; hold remains open; 12-char independent evidence for link/create per site engine; claimed/overdue/held fixtures | Server lease/version/authorization and exact resolve semantics; local CRM fixture changes are not real delivery |
+| review_manager | Same review task plus explicit bulk selection and assignment reason | Real manager capacity, partial bulk failure, assignment conflicts and server audit |
+| auditor | Search example event references → detail → technical proof disclosure → scope/reason → local JSON export | Authenticated query, action/result filters, scoped/redacted export, genuine ledger proofs |
+| dpo | DSR list/create/assign/detail → allowed transition + reason/evidence, all six request types; terminal completed/rejected/cancelled; subject-scope audit | Service pseudonymization, actual evidence collection, outcome delivery and DSR export |
+| policy_admin | Proposal ID, version, one field diff, normal/high risk, simulated distinct actors, self/repeat approval blocked, publish only after required approvals | Full structured diff array, server sensitive-value scanning and digest, authorized publish, stale approvals |
+| security_admin | Control status unknown when disconnected, local Web Crypto SHA-256 chain example with intact/modified fixture, audit read without export, privileged actions shown unavailable | Authenticated integrity result, signed checkpoints, immutable archive, key/retention health and exact controlled approval routes (library exists, HTTP endpoints absent in inspected app) |
+| integration_admin | 1C not configured, read-only probe boundary, example delivery lookup for pending/in_flight/succeeded/retry/dead plus unknown; no blind retry | Real probe/receipt/outbox, missing manual retry route, integration authentication and mapping |
+
+Access: /scenarios is a directory to the same /workspace runtime. The role switch is demo-only, not an authorization boundary. Legacy parallel ProductLab examples are hidden on product/scenarios pages. Local state is not durable and resets on reload. Framer code uses shared Action/Card/Row primitives, shared stylesheet and source v2 geometry (12/20 px) pending design-system-wide reconciliation. Original case artwork preserved; website/case evidence refreshed from revised component.
+
+Visual evidence (Framer rendered states, not click-through results):
+- Scenario directory: https://framerusercontent.com/screenshots/on-demand/9daf6cee-bbad-4ac5-b03b-ecba0ffe33f2.jpg
+- Review evidence: https://framerusercontent.com/screenshots/on-demand/2702edfc-c963-4ba4-b75a-847399a21a6e.jpg
+- 320px DSR: https://framerusercontent.com/screenshots/on-demand/b48f8d78-a750-4298-97da-1c4c7545c520.jpg
+- 768px export: https://framerusercontent.com/screenshots/on-demand/29983e54-5365-422d-ab00-022882677d30.jpg
+- 3840px policy: https://framerusercontent.com/screenshots/on-demand/12f4842d-94f3-468f-96e0-5aa7bba22115.jpg
+- Case: https://framerusercontent.com/screenshots/on-demand/77152833-4e38-4cb3-a5bf-ba6d60277955.jpg
+
+QA status: REVIEW. Code diagnostics empty; visual specimens captured using component properties; click-through, actual downloads, Web Crypto execution, deep links, keyboard, screen reader, physical devices, text zoom, landscape height, all negative paths, integration and human acceptance are UNTESTED. Do not equate the eight role entry points with complete backend scenario coverage. No live publication or backend change.
