@@ -1,0 +1,853 @@
+{
+  "revision": 10,
+  "date": "2026-12-06",
+  "status": "review",
+  "canonicalFramerProject": "https://framer.com/projects/YxgVoU9DjbRt3FbNFlGO",
+  "themePresentation": "Every named state displays both themes; pairs stack at narrow widths. Shared usage, anatomy, API and acceptance criteria always visible.",
+  "geometry": {
+    "controlHeight": 48,
+    "minTouchTarget": 44,
+    "labelGap": 8,
+    "fieldGap": 16,
+    "controlRadius": 12,
+    "surfaceRadius": 20
+  },
+  "topics": {
+    "Button": [
+      "Primary",
+      "Secondary",
+      "Quiet",
+      "Destructive",
+      "Loading",
+      "Disabled",
+      "Long label"
+    ],
+    "Icon button": [
+      "Resting",
+      "Pressed",
+      "Disabled",
+      "Focus"
+    ],
+    "Text input": [
+      "Empty",
+      "Filled",
+      "Required error",
+      "Read only",
+      "Disabled",
+      "Long label",
+      "Character limit"
+    ],
+    "Search input": [
+      "Empty",
+      "Filled",
+      "Long query",
+      "Disabled"
+    ],
+    "Number input": [
+      "Empty",
+      "Zero",
+      "Negative",
+      "Maximum",
+      "Overflow"
+    ],
+    "Date input": [
+      "Empty",
+      "Filled",
+      "Out of range",
+      "Read only",
+      "Disabled"
+    ],
+    "Textarea": [
+      "Empty",
+      "Filled",
+      "Long content",
+      "Character limit",
+      "Error",
+      "Disabled"
+    ],
+    "Select": [
+      "Placeholder",
+      "Selected",
+      "Required error",
+      "Disabled",
+      "Long option",
+      "No options"
+    ],
+    "Checkbox": [
+      "Unchecked",
+      "Checked",
+      "Mixed",
+      "Disabled",
+      "Long label"
+    ],
+    "Radio group": [
+      "Unselected",
+      "Selected",
+      "Disabled",
+      "Long options"
+    ],
+    "Switch": [
+      "Off",
+      "On",
+      "Disabled off",
+      "Disabled on"
+    ],
+    "Selection chip": [
+      "Selected",
+      "Long value",
+      "Disabled",
+      "Removed"
+    ],
+    "Status label": [
+      "Neutral",
+      "Review",
+      "Confirmed",
+      "Locked",
+      "Unknown",
+      "Error"
+    ],
+    "Inline notice": [
+      "Information",
+      "Warning",
+      "Error",
+      "Long message"
+    ],
+    "Progress indicator": [
+      "Zero",
+      "Partial",
+      "Unknown",
+      "Complete",
+      "Interrupted",
+      "Paused"
+    ],
+    "Skeleton": [
+      "Short",
+      "Multi-line",
+      "Reduced motion",
+      "Loaded"
+    ],
+    "Pagination": [
+      "First",
+      "Middle",
+      "Last",
+      "Empty"
+    ],
+    "Disclosure": [
+      "Closed",
+      "Open",
+      "Long title",
+      "Unavailable"
+    ],
+    "Dialog": [
+      "Ready",
+      "Long content",
+      "Blocked",
+      "Cancelled"
+    ],
+    "Identifier": [
+      "Short",
+      "Long",
+      "Missing",
+      "Copy failed"
+    ],
+    "Navigation": [
+      "First page",
+      "Last page",
+      "No pages",
+      "Long contextual label"
+    ],
+    "Record lists": [
+      "No records",
+      "No results",
+      "Last page",
+      "Locked selection",
+      "Long record"
+    ],
+    "Identity comparison": [
+      "No conflicts",
+      "Missing value",
+      "Long value",
+      "Conflicting roles"
+    ],
+    "Audit & evidence": [
+      "No events",
+      "Redacted event",
+      "Unverified proof",
+      "Long event"
+    ],
+    "Permissions & policy": [
+      "Read only",
+      "Legal hold",
+      "Access revoked",
+      "Authorized review"
+    ],
+    "Disclosure & material": [
+      "Collapsed",
+      "Expanded",
+      "Long content",
+      "Unavailable details"
+    ],
+    "Data import": [
+      "Empty file",
+      "Invalid extension",
+      "Too large",
+      "Malformed JSON",
+      "Valid preview"
+    ],
+    "Field mapping": [
+      "Missing required",
+      "Duplicate target",
+      "Valid mapping",
+      "Changed after validation"
+    ],
+    "Policy diff": [
+      "No changes",
+      "Changed field",
+      "Removed field",
+      "Scope changed"
+    ],
+    "Operational analytics": [
+      "No observations",
+      "Zero outcomes",
+      "Large values",
+      "Small denominator"
+    ],
+    "Search & inspection": [
+      "No results",
+      "Long reference",
+      "Restricted record",
+      "Copy failure"
+    ],
+    "Notifications & layers": [
+      "No unread",
+      "Unread item",
+      "Read not resolved",
+      "Dismiss feedback"
+    ],
+    "Async & motion": [
+      "Waiting",
+      "Interrupted",
+      "Unknown outcome",
+      "Completed",
+      "Reduced motion"
+    ],
+    "Actions": [
+      "Resting",
+      "Loading",
+      "Disabled",
+      "Destructive",
+      "Long label"
+    ],
+    "Text & number": [
+      "Empty required",
+      "Invalid with help",
+      "Read only",
+      "Disabled",
+      "At length limit",
+      "Zero amount",
+      "Search clear"
+    ],
+    "Selection": [
+      "Mixed checkbox",
+      "Disabled",
+      "Limit reached",
+      "Unavailable option",
+      "Long label"
+    ],
+    "Status & feedback": [
+      "Zero progress",
+      "Unknown progress",
+      "Paused",
+      "Interrupted",
+      "Complete",
+      "Invalid total"
+    ],
+    "Decision & confirmation": [
+      "Review before commit",
+      "Cancel confirmation",
+      "Blocked permission"
+    ],
+    "Delivery & recovery": [
+      "Unknown receipt",
+      "Retry blocked",
+      "Delivered receipt"
+    ],
+    "Structured input": [
+      "Empty form",
+      "Invalid range",
+      "Zero amount",
+      "Long text",
+      "Valid form"
+    ],
+    "Inline editing": [
+      "Idle",
+      "Dirty draft",
+      "Stale version",
+      "Revoked access",
+      "Save failure"
+    ],
+    "Bulk actions": [
+      "Nothing selected",
+      "Partial selection",
+      "All eligible",
+      "Partial failure"
+    ],
+    "Content & identifiers": [
+      "Long ID",
+      "Missing value",
+      "Copy failure",
+      "Long localized label"
+    ]
+  },
+  "atoms": [
+    {
+      "name": "Button",
+      "desc": "Primary, secondary, quiet and destructive actions",
+      "api": "Button · variant, loading, disabled, fullWidth",
+      "usage": "Primary action advances one task. Destructive requires confirmation.",
+      "states": [
+        [
+          "Primary",
+          "One clear action"
+        ],
+        [
+          "Secondary",
+          "Lower emphasis than primary"
+        ],
+        [
+          "Quiet",
+          "No decorative outline"
+        ],
+        [
+          "Destructive",
+          "Uses error role only for destructive intent"
+        ],
+        [
+          "Loading",
+          "Stable size and no repeat activation"
+        ],
+        [
+          "Disabled",
+          "No activation"
+        ],
+        [
+          "Long label",
+          "Wraps without clipping"
+        ]
+      ]
+    },
+    {
+      "name": "Icon button",
+      "desc": "Compact named actions",
+      "api": "IconButton · label, disabled, onClick",
+      "usage": "44px minimum hit area; accessible name describes action.",
+      "states": [
+        [
+          "Resting",
+          "Named action and centered 20px icon"
+        ],
+        [
+          "Pressed",
+          "Toggle state is programmatically exposed"
+        ],
+        [
+          "Disabled",
+          "No activation"
+        ],
+        [
+          "Focus",
+          "Full focus ring, no one-sided line"
+        ]
+      ]
+    },
+    {
+      "name": "Text input",
+      "desc": "Single-line values and evidence",
+      "api": "Field · value, onChange, required, readOnly, disabled, help, error",
+      "usage": "Label always visible; independent help and error IDs.",
+      "states": [
+        [
+          "Empty",
+          "Placeholder not a substitute for label"
+        ],
+        [
+          "Filled",
+          "Value remains visible"
+        ],
+        [
+          "Required error",
+          "Error text and complete semantic contour"
+        ],
+        [
+          "Read only",
+          "Value can be selected and copied"
+        ],
+        [
+          "Disabled",
+          "Cannot be edited"
+        ],
+        [
+          "Long label",
+          "Wraps without collision"
+        ],
+        [
+          "Character limit",
+          "Count and maxLength agree"
+        ]
+      ]
+    },
+    {
+      "name": "Search input",
+      "desc": "Search, clearing, and empty queries",
+      "api": "Field · type=search, clearable, onChange",
+      "usage": "Clear resets query and restores focus; no stale results.",
+      "states": [
+        [
+          "Empty",
+          "No query entered"
+        ],
+        [
+          "Filled",
+          "Clear action appears"
+        ],
+        [
+          "Long query",
+          "Input scrolls internally"
+        ],
+        [
+          "Disabled",
+          "No clear or edits"
+        ]
+      ]
+    },
+    {
+      "name": "Number input",
+      "desc": "Bounded numerical values",
+      "api": "Field · type=number, min, max, step",
+      "usage": "Zero is valid; empty not coerced; limits explicit.",
+      "states": [
+        [
+          "Empty",
+          "No implied numeric value"
+        ],
+        [
+          "Zero",
+          "Zero retained"
+        ],
+        [
+          "Negative",
+          "Reject value below minimum"
+        ],
+        [
+          "Maximum",
+          "Boundary valid"
+        ],
+        [
+          "Overflow",
+          "Shows max constraint"
+        ]
+      ]
+    },
+    {
+      "name": "Date input",
+      "desc": "Calendar dates, no UTC drift",
+      "api": "Field · type=date, min, max",
+      "usage": "Use local calendar date strings; native keyboard access.",
+      "states": [
+        [
+          "Empty",
+          "No preselected date"
+        ],
+        [
+          "Filled",
+          "Date retained"
+        ],
+        [
+          "Out of range",
+          "Explicit minimum date error"
+        ],
+        [
+          "Read only",
+          "Cannot change date"
+        ],
+        [
+          "Disabled",
+          "Cannot open calendar"
+        ]
+      ]
+    },
+    {
+      "name": "Textarea",
+      "desc": "Multiline evidence",
+      "api": "TextArea · value, maxLength, error, disabled, readOnly",
+      "usage": "No resize grip; content scrolls within bounded height.",
+      "states": [
+        [
+          "Empty",
+          "Label remains visible"
+        ],
+        [
+          "Filled",
+          "Line breaks retained"
+        ],
+        [
+          "Long content",
+          "Scroll without layout shift"
+        ],
+        [
+          "Character limit",
+          "Count matches accepted input"
+        ],
+        [
+          "Error",
+          "Explains missing evidence"
+        ],
+        [
+          "Disabled",
+          "Cannot edit"
+        ]
+      ]
+    },
+    {
+      "name": "Select",
+      "desc": "Single choice from known options",
+      "api": "SelectAtom · value, options, disabled, error",
+      "usage": "Consistent 16px chevron; label associated; native select semantics.",
+      "states": [
+        [
+          "Placeholder",
+          "No implicit selection"
+        ],
+        [
+          "Selected",
+          "Selected option visible"
+        ],
+        [
+          "Required error",
+          "Error text; full contour"
+        ],
+        [
+          "Disabled",
+          "Cannot open options"
+        ],
+        [
+          "Long option",
+          "Control width remains bounded"
+        ],
+        [
+          "No options",
+          "Explicit unavailable state"
+        ]
+      ]
+    },
+    {
+      "name": "Checkbox",
+      "desc": "Independent binary and mixed values",
+      "api": "Check · checked, mixed, disabled, description",
+      "usage": "Mixed means some children selected; 44px hit area.",
+      "states": [
+        [
+          "Unchecked",
+          "Not selected"
+        ],
+        [
+          "Checked",
+          "Selected"
+        ],
+        [
+          "Mixed",
+          "Partial selection exposed"
+        ],
+        [
+          "Disabled",
+          "No activation"
+        ],
+        [
+          "Long label",
+          "Label wraps beside control"
+        ]
+      ]
+    },
+    {
+      "name": "Radio group",
+      "desc": "Mutually exclusive choices",
+      "api": "ChoiceGroup · options, value, disabled",
+      "usage": "Unique group name; keyboard arrows use native semantics.",
+      "states": [
+        [
+          "Unselected",
+          "No preselection"
+        ],
+        [
+          "Selected",
+          "Exactly one selected"
+        ],
+        [
+          "Disabled",
+          "No changes"
+        ],
+        [
+          "Long options",
+          "Label wraps without control shrink"
+        ]
+      ]
+    },
+    {
+      "name": "Switch",
+      "desc": "Immediate reversible settings",
+      "api": "Toggle · checked, disabled, onChange",
+      "usage": "Switch must convey on/off, not use color alone.",
+      "states": [
+        [
+          "Off",
+          "Off state and label visible"
+        ],
+        [
+          "On",
+          "On state and label visible"
+        ],
+        [
+          "Disabled off",
+          "No activation"
+        ],
+        [
+          "Disabled on",
+          "Current state retained"
+        ]
+      ]
+    },
+    {
+      "name": "Selection chip",
+      "desc": "Removable selected values",
+      "api": "Chip · label, onRemove, disabled",
+      "usage": "Remove action has explicit name; long values wrap.",
+      "states": [
+        [
+          "Selected",
+          "One value visible"
+        ],
+        [
+          "Long value",
+          "No clipping"
+        ],
+        [
+          "Disabled",
+          "Cannot remove"
+        ],
+        [
+          "Removed",
+          "Empty state visible after removal"
+        ]
+      ]
+    },
+    {
+      "name": "Status label",
+      "desc": "Semantic state labels",
+      "api": "SemanticState · state, label",
+      "usage": "Status always communicates via text, not color only.",
+      "states": [
+        [
+          "Neutral",
+          "No implied success"
+        ],
+        [
+          "Review",
+          "Needs review"
+        ],
+        [
+          "Confirmed",
+          "Confirmed result"
+        ],
+        [
+          "Locked",
+          "Restricted state"
+        ],
+        [
+          "Unknown",
+          "No success implied"
+        ],
+        [
+          "Error",
+          "Actual failure only"
+        ]
+      ]
+    },
+    {
+      "name": "Inline notice",
+      "desc": "Contextual feedback",
+      "api": "Notice · kind, children",
+      "usage": "Place beside the relevant control; avoid competing primary action.",
+      "states": [
+        [
+          "Information",
+          "Neutral context"
+        ],
+        [
+          "Warning",
+          "Explains risk"
+        ],
+        [
+          "Error",
+          "Specific cause and recovery"
+        ],
+        [
+          "Long message",
+          "Wraps readable content"
+        ]
+      ]
+    },
+    {
+      "name": "Progress indicator",
+      "desc": "Known and unknown completion",
+      "api": "ProgressState · value, total, state",
+      "usage": "Unknown does not imply 0% or completion.",
+      "states": [
+        [
+          "Zero",
+          "0 of total is valid"
+        ],
+        [
+          "Partial",
+          "Value proportional to total"
+        ],
+        [
+          "Unknown",
+          "No fabricated percentage"
+        ],
+        [
+          "Complete",
+          "Requires actual completed value"
+        ],
+        [
+          "Interrupted",
+          "Failure explicitly described"
+        ],
+        [
+          "Paused",
+          "No success implied"
+        ]
+      ]
+    },
+    {
+      "name": "Skeleton",
+      "desc": "Layout-preserving loading placeholder",
+      "api": "Skeleton · lines, busy",
+      "usage": "No motion required; loading does not masquerade as real content.",
+      "states": [
+        [
+          "Short",
+          "Preserves one line height"
+        ],
+        [
+          "Multi-line",
+          "Preserves expected content rhythm"
+        ],
+        [
+          "Reduced motion",
+          "Static surface"
+        ],
+        [
+          "Loaded",
+          "Placeholder removed"
+        ]
+      ]
+    },
+    {
+      "name": "Pagination",
+      "desc": "Navigation within result set",
+      "api": "Pagination · page, total, onChange",
+      "usage": "Bounds enforced; empty result set has no navigation.",
+      "states": [
+        [
+          "First",
+          "Previous disabled"
+        ],
+        [
+          "Middle",
+          "Both actions enabled"
+        ],
+        [
+          "Last",
+          "Next disabled"
+        ],
+        [
+          "Empty",
+          "No fictitious page"
+        ]
+      ]
+    },
+    {
+      "name": "Disclosure",
+      "desc": "Progressive optional detail",
+      "api": "Disclosure · open, title, children",
+      "usage": "Native keyboard activation; required criteria never hidden here.",
+      "states": [
+        [
+          "Closed",
+          "Only optional detail collapsed"
+        ],
+        [
+          "Open",
+          "Content visible"
+        ],
+        [
+          "Long title",
+          "Wraps beside affordance"
+        ],
+        [
+          "Unavailable",
+          "Explain missing access"
+        ]
+      ]
+    },
+    {
+      "name": "Dialog",
+      "desc": "Confirmation and cancellation",
+      "api": "ConfirmDialog · open, action, onClose, onConfirm",
+      "usage": "Focus return, escape and cancel; do not commit on open.",
+      "states": [
+        [
+          "Ready",
+          "Explicit trigger"
+        ],
+        [
+          "Long content",
+          "Bounded readable body"
+        ],
+        [
+          "Blocked",
+          "Trigger unavailable"
+        ],
+        [
+          "Cancelled",
+          "No action applied"
+        ]
+      ]
+    },
+    {
+      "name": "Identifier",
+      "desc": "Copyable exact source ID",
+      "api": "Identifier · value, label, onCopy",
+      "usage": "Do not silently truncate source evidence; missing distinct from empty.",
+      "states": [
+        [
+          "Short",
+          "Exact value visible"
+        ],
+        [
+          "Long",
+          "Wrap without breaking layout"
+        ],
+        [
+          "Missing",
+          "No fabricated value"
+        ],
+        [
+          "Copy failed",
+          "Provide manual recovery"
+        ]
+      ]
+    }
+  ],
+  "validation": "Local interactive specimens. No claim that all 398 examples passed interaction or accessibility QA. Whole source synchronization remains open."
+}
